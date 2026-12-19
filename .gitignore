@@ -1,0 +1,23 @@
+# Local Python environment and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+# External ESA dataset (do not commit)
+/data/
+/space-debris-the-origin/
+/space-debris-the-origin.zip
+/sat/
+/deb_train/
+/deb_test/
+/labels_train.dat
+# Locally generated outputs
+/figures/
+/results/
+/reproduction_results_local.json

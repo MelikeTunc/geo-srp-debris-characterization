@@ -1,0 +1,35 @@
+{
+  "title": "Physics-Informed Machine Learning for Geosynchronous Debris Attribution and Area-to-Mass Estimation: Reproducibility Archive",
+  "description": "Source code, experimental protocols and machine-readable results for a physics-informed characterization of geosynchronous debris using the ESA Kelvins Space Debris: the Origin dataset. Includes Sun-referenced eccentricity descriptors, an analytical solar radiation pressure baseline, matched-statistics ablations, parent-candidate ranking, robustness analyses and reproducibility checks. The original dataset is obtained separately from its official record (10.5281/zenodo.4986292).",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Tunç, Melike",
+      "orcid": "0009-0003-6052-421X",
+      "affiliation": "KTO Karatay University, Konya, Türkiye"
+    },
+    {
+      "name": "Bakım, Sümeyye",
+      "orcid": "0000-0002-6957-2328",
+      "affiliation": "KTO Karatay University, Konya, Türkiye"
+    }
+  ],
+  "version": "1.0.0",
+  "keywords": [
+    "space debris",
+    "geosynchronous orbit",
+    "solar radiation pressure",
+    "area-to-mass ratio",
+    "space situational awareness",
+    "origin attribution",
+    "random forest",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.4986292",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}
