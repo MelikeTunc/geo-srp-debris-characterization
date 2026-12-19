@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: 'Physics-Informed Machine Learning for Geosynchronous Debris Attribution and Area-to-Mass Estimation:
+  Reproducibility Archive'
+message: If you use this software, please cite the archived release and the associated article.
+type: software
+authors:
+- family-names: Tunç
+  given-names: Melike
+  affiliation: KTO Karatay University, Konya, Türkiye
+  orcid: https://orcid.org/0009-0003-6052-421X
+- family-names: Bakım
+  given-names: Sümeyye
+  affiliation: KTO Karatay University, Konya, Türkiye
+  orcid: https://orcid.org/0000-0002-6957-2328
+version: 1.0.0
+keywords:
+- space debris
+- geosynchronous orbit
+- solar radiation pressure
+- area-to-mass ratio
+- space situational awareness
+- origin attribution
+- random forest
+- reproducibility
+abstract: 'Source code, experimental protocols and machine-readable results for a physics-informed characterization
+  of geosynchronous debris using the ESA Kelvins Space Debris: the Origin dataset. Includes Sun-referenced
+  eccentricity descriptors, an analytical solar radiation pressure baseline, matched-statistics ablations,
+  parent-candidate ranking, robustness analyses and reproducibility checks. The original dataset is obtained
+  separately from its official record (10.5281/zenodo.4986292).'

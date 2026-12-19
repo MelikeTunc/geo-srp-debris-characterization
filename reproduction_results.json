@@ -1,0 +1,354 @@
+{
+  "_protocol": {
+    "estimator_seed": "equal to the CV seed",
+    "cv_seeds": 5,
+    "paired_seeds": 10,
+    "attribution_seeds": 8,
+    "phase_trials": 200,
+    "noise_seed": 7,
+    "thin_seeds": [
+      11,
+      12,
+      13
+    ],
+    "phase_seed": 0,
+    "quick": false
+  },
+  "_dataset": {
+    "root": "space-debris-the-origin",
+    "n_sat": 100,
+    "n_train": 100,
+    "n_eval": 100,
+    "n_single_obs_train": 8,
+    "n_single_obs_eval": 8,
+    "median_obs": 7.5,
+    "median_span_days": 6760.0,
+    "root_note": "directory name only; the absolute path of the run machine is deliberately not recorded"
+  },
+  "sun_frame": {
+    "theory_forced_e_per_am": 0.011173319432104012,
+    "measured_slope": 0.010000829887297884,
+    "ratio_measured_to_theory": 0.8950634543359386,
+    "spearman_e_par": 0.9407620762076206,
+    "spearman_mean_h": -0.05203720372037203,
+    "spearman_mean_k": 0.17366936693669363,
+    "phase_sweep_deg": {
+      "0": 0.9407620762076206,
+      "90": -0.2730993099309931,
+      "180": -0.9407620762076206,
+      "270": 0.2730993099309931
+    },
+    "random_phase_abs_rho_mean": 0.09915229522952294,
+    "random_phase_abs_rho_max": 0.3097269726972697,
+    "spearman_e_par_equatorial": 0.9408220822082207
+  },
+  "table4_ablation": {
+    "dummy": 0.5546768166458114,
+    "linear sigma_e": 0.335416806959764,
+    "linear mean_e_par": 0.30632629311828397,
+    "RF instantaneous(4)": 0.3019238192000178,
+    "RF Delta_e(1)": 0.21499415469172883,
+    "RF sigma_e(1)": 0.20334413255558365,
+    "RF Sun-frame(4)": 0.16322185392799396,
+    "RF scalar(10)": 0.140177496273238,
+    "RF +arc span(11)": 0.14051061356160416,
+    "RF +inertial sd(14)": 0.14407196909199324,
+    "RF +inertial mean,sd(14)": 0.14541006479573443,
+    "RF +Sun-frame(14)": 0.11522422933562201,
+    "analytical inversion (no training)": 0.16748258294845697
+  },
+  "sun_frame_paired": {
+    "scalar_vs_full": {
+      "better": 10,
+      "n": 10,
+      "gain_pct": 17.57394836541154,
+      "wilcoxon_p": 0.001953125
+    },
+    "inertial_matched_vs_full": {
+      "better": 10,
+      "n": 10,
+      "gain_pct": 19.95102420812742,
+      "wilcoxon_p": 0.001953125
+    }
+  },
+  "table3_protocols": {
+    "cv_5x5_mean": 0.11522422933562204,
+    "cv_5x5_fold_min": 0.06297853676701358,
+    "cv_5x5_fold_max": 0.15388333413601568,
+    "single_holdout_25": 0.1291411534651293,
+    "ten_splits_mean": 0.12317992162490521,
+    "ten_splits_min": 0.09728894971331158,
+    "ten_splits_max": 0.14319968967353047,
+    "linear_median_abs_err": 0.6737209652359986,
+    "linear_median_rel_err_pct": 17.279702082009614
+  },
+  "table5_attribution": {
+    "A_naive_top1": 4.0,
+    "B_physics_top1": 7.0,
+    "B_physics_top5": 25.0,
+    "C_hybrid_top1": 11.375,
+    "C_hybrid_top5": 27.875,
+    "Cplus_enriched_top1": 13.125,
+    "Cplus_enriched_top5": 31.75,
+    "enriched_top1_range": [
+      10.0,
+      17.0
+    ],
+    "wilcoxon_top1_p": 0.0625,
+    "wilcoxon_top5_p": 0.0625,
+    "enriched_better_top1_seeds": 5,
+    "enriched_better_top5_seeds": 5,
+    "n_seeds": 8
+  },
+  "table7_rank_metrics": {
+    "mrr": 0.23042961307929744,
+    "median_rank": 16.3125,
+    "mean_rank": 26.895000000000003,
+    "macro_precision": 0.10393137758512389,
+    "macro_recall": 0.10068260632916656,
+    "macro_f1": 0.0930199099112887
+  },
+  "wilson_ci": {
+    "top1": [
+      13.0,
+      7.757093858414264,
+      20.98052189480988
+    ],
+    "top5": [
+      32.0,
+      23.669010815456883,
+      41.66280225367919
+    ]
+  },
+  "table8_kelvins": {
+    "G1": 0.86875,
+    "baseline": {
+      "G2": 163.92167162419446,
+      "G": 307.1973738477134
+    },
+    "plain": {
+      "log10_mae": 0.11547969216615399,
+      "G2": 13.183575431144089,
+      "G2_sd": 1.0960579132777941,
+      "G": 25.505556586950515,
+      "G_sd": 2.048258225437878
+    },
+    "smear": {
+      "log10_mae": 0.1150533748330644,
+      "G2": 12.349486966713208,
+      "G2_sd": 1.0579695530253066,
+      "G": 23.946853769045305,
+      "G_sd": 1.9770806022160416,
+      "vs_plain": {
+        "better": 10,
+        "n": 10,
+        "dG2_pct": 6.326724254639449,
+        "wilcoxon_p": 0.001953125
+      }
+    },
+    "pertree": {
+      "log10_mae": 0.11896900690989423,
+      "G2": 11.53214597582362,
+      "G2_sd": 1.0546932414952321,
+      "G": 22.41944779232039,
+      "G_sd": 1.9709579950442149,
+      "vs_plain": {
+        "better": 10,
+        "n": 10,
+        "dG2_pct": 12.5264156445696,
+        "wilcoxon_p": 0.001953125
+      }
+    },
+    "linear": {
+      "log10_mae": 0.12189218268020674,
+      "G2": 11.107729826528649,
+      "G2_sd": 1.3930376093184331,
+      "G": 21.626320113325413,
+      "G_sd": 2.6032390324138217,
+      "vs_plain": {
+        "better": 10,
+        "n": 10,
+        "dG2_pct": 15.745695205805754,
+        "wilcoxon_p": 0.001953125
+      }
+    }
+  },
+  "fig9_robustness": {
+    "noise": {
+      "0": {
+        "am_mae": 0.1149796797014262,
+        "top1": 14.5,
+        "top5": 36.0
+      },
+      "1": {
+        "am_mae": 0.11414052974827572,
+        "top1": 15.0,
+        "top5": 31.5
+      },
+      "3": {
+        "am_mae": 0.11315863830056593,
+        "top1": 15.0,
+        "top5": 32.0
+      },
+      "10": {
+        "am_mae": 0.11250171356155152,
+        "top1": 14.0,
+        "top5": 32.5
+      }
+    },
+    "fixed_span_thinning": {
+      "2": {
+        "eligible": 92,
+        "mean_obs": 1.92,
+        "median_span_days": 6760.0,
+        "am_mae": 0.19949900013835561,
+        "am_mae_sd_over_thin_seeds": 3.204937810639273e-17,
+        "top1": 5.5,
+        "top5": 25.0
+      },
+      "3": {
+        "eligible": 85,
+        "mean_obs": 2.77,
+        "median_span_days": 6760.0,
+        "am_mae": 0.15814100179075818,
+        "am_mae_sd_over_thin_seeds": 0.0041733438108737825,
+        "top1": 8.0,
+        "top5": 27.5
+      },
+      "5": {
+        "eligible": 71,
+        "mean_obs": 4.26,
+        "median_span_days": 6760.0,
+        "am_mae": 0.13645122336941276,
+        "am_mae_sd_over_thin_seeds": 0.0038864123070466022,
+        "top1": 9.5,
+        "top5": 29.0
+      },
+      "8": {
+        "eligible": 50,
+        "mean_obs": 5.97,
+        "median_span_days": 6760.0,
+        "am_mae": 0.12088163914600682,
+        "am_mae_sd_over_thin_seeds": 0.002785357188025028,
+        "top1": 11.0,
+        "top5": 29.5
+      }
+    },
+    "arc_truncation": {
+      "0.25": {
+        "mean_obs": 2.41,
+        "median_span_days": 1080.0,
+        "am_mae": 0.244558835975802,
+        "top1": 24.5,
+        "top5": 42.5
+      },
+      "0.50": {
+        "mean_obs": 3.9,
+        "median_span_days": 2570.0,
+        "am_mae": 0.19186738183251775,
+        "top1": 29.0,
+        "top5": 44.0
+      },
+      "0.75": {
+        "mean_obs": 5.27,
+        "median_span_days": 3870.0,
+        "am_mae": 0.17130426641260263,
+        "top1": 23.0,
+        "top5": 42.0
+      },
+      "1.00": {
+        "mean_obs": 7.51,
+        "median_span_days": 6760.0,
+        "am_mae": 0.11497967970142621,
+        "top1": 14.5,
+        "top5": 36.0
+      }
+    }
+  },
+  "breakup_lag_diagnostic": {
+    "all_obs_after_breakup": true,
+    "mean_lag_days_full_arc": 6222.019232434232,
+    "spearman_rank_vs_lag": 0.2007868010127376,
+    "p": 0.04516950037297612,
+    "truncation_mean_lag_days": {
+      "0.25": 3661.76,
+      "0.50": 4333.938571428572,
+      "0.75": 4926.520703463203,
+      "1.00": 6222.019232434232
+    },
+    "thinning_mean_lag_days": {
+      "2": 6292.15,
+      "3": 6298.766666666666,
+      "5": 6269.285,
+      "8": 6232.676428571428
+    }
+  },
+  "_checks": [
+    {
+      "check": "scalar descriptor has 10 features",
+      "pass": true,
+      "detail": "got 10"
+    },
+    {
+      "check": "full descriptor has 14 features",
+      "pass": true,
+      "detail": "got 14"
+    },
+    {
+      "check": "matched control has 14 features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "no NaN or inf in features",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "per-tree back-transform differs from plain in log space",
+      "pass": true,
+      "detail": "(each row must use its own point prediction)"
+    },
+    {
+      "check": "fixed-span thinning preserves the median arc span",
+      "pass": true,
+      "detail": "{'2': 6760.0, '3': 6760.0, '5': 6760.0, '8': 6760.0}"
+    },
+    {
+      "check": "Sun-frame slope within 25% of theory",
+      "pass": true,
+      "detail": "ratio 0.90"
+    },
+    {
+      "check": "random-phase control destroys the correlation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "every observation postdates its break-up",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "truncation reduces the lag since break-up, thinning does not",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "pipeline reads only columns 0 and 1 of the label file",
+      "pass": true,
+      "detail": "(parent id and Cr(A/m); the break-up epoch is diagnostic only)"
+    }
+  ],
+  "_runtime_s": 1005.5,
+  "_versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "matplotlib": "3.11.2",
+    "python": "3.13.18"
+  }
+}

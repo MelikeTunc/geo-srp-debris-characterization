@@ -1,0 +1,26 @@
+Environment of the reported reproduction run
+============================================
+
+Python            3.13.18
+Operating system  Linux (x86_64), container image
+numpy             2.5.3
+scipy             1.18.1
+scikit-learn      1.9.1
+matplotlib        3.11.2
+xgboost           3.4.1
+lightgbm          4.7.0
+catboost          1.2.10
+
+These are the versions actually present when the numbers in the manuscript
+were produced; they were read from the running interpreter and are not
+reconstructed from memory. pandas is not used by any script in this archive
+and is therefore not listed.
+
+Determinism
+-----------
+All results are deterministic given the dataset and the seed protocol
+documented at the top of reproduce_all.py. Random forests are fitted with
+n_jobs=-1; scikit-learn's forests are deterministic under a fixed
+random_state regardless of thread count, so parallelism does not affect the
+reported numbers. Minor differences in the last reported digit can still
+arise across BLAS builds and library versions.
